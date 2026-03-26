@@ -1,0 +1,2 @@
+# GGCommoniOSAppFundation
+通用iOSApp开发框架
